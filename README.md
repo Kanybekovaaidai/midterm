@@ -21,7 +21,7 @@ Static multi-page website for Engineering College with responsive design.
 - Images from Unsplash
 
 ## Live URL
-[GitHub Pages URL]
+[Engineering College Website](https://kanybekovaaidai.github.io/midterm/)
 
 ## Navigation
 Use top navigation to browse between pages
